@@ -1,0 +1,39 @@
+# API
+fastapi==0.166.0
+uvicorn[standard]==0.56.0
+python-multipart==0.0.34
+pydantic==2.14.4
+pydantic-settings==2.16.4
+
+# Database (Prisma Postgres via psycopg 3)
+SQLAlchemy==2.1.10
+psycopg[binary]==3.3.10
+
+# Resume text extraction
+pymupdf==2.2
+python-docx==1.2.0
+# OCR for text inside images of PDFs (free, local; models ship in the package)
+rapidocr==3.10.1
+onnxruntime==1.32.0
+
+# AI extraction and validation of contact details
+openai==3.66.0
+phonenumbers==9.0.45
+email-validator==2.4.0
+
+# Encryption of candidate phones/emails
+cryptography==51.0.1
+
+# File storage (S3)
+boto3==1.44.21
+
+# Tests
+pytest==9.2.0
+httpx==0.29.0
+
+# Migrations and the halfvec column type
+alembic==1.20.1
+pgvector==0.5.1
+
+# Tests: real Postgres SQL parser to check migration files offline
+pglast==8.9
